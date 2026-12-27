@@ -1,4 +1,4 @@
-[![Featured on Chợ Dev](https://chodev.pro/api/badges/web?theme=light)](https://chodev.pro/p/web?utm_source=chodev_badge&utm_medium=readme&utm_campaign=featured_on_chodev&ref=badge-web)
+[![Featured on Chợ Dev](https://chodev.pro/api/badges/chodev?theme=light)](https://chodev.pro/p/chodev?utm_source=chodev_badge&utm_medium=readme&utm_campaign=featured_on_chodev&ref=badge-chodev)
 
 # chodev.pro — Research Archive
 
@@ -20,6 +20,59 @@ Repository này ghi lại các tài liệu và thành phần kỹ thuật đư�
     ├── overview.md
     ├── repository-structure.md
     └── source-inventory.md
+```
+
+## Tích hợp huy hiệu Featured on Chợ Dev
+
+### HTML — iframe
+
+```html
+<iframe
+  src="https://chodev.pro/embed/badge/chodev?theme=light"
+  width="250"
+  height="54"
+  frameborder="0"
+  scrolling="no"
+  loading="lazy"
+  referrerpolicy="origin"
+  allowtransparency="true"
+  style="border:none; overflow:hidden; border-radius:14px; background:transparent;"
+  title="Featured on Chợ Dev"
+>
+  <a href="https://chodev.pro/p/chodev?utm_source=chodev_badge&utm_medium=website&utm_campaign=featured_on_chodev&ref=badge-chodev" target="_blank" rel="noopener">Featured on Chợ Dev</a>
+</iframe>
+```
+
+### HTML — interactive embed
+
+```html
+<div class="chodev-badge" data-chodev-badge="chodev" data-theme="light">
+  <a href="https://chodev.pro/p/chodev?utm_source=chodev_badge&utm_medium=website&utm_campaign=featured_on_chodev&ref=badge-chodev" target="_blank" rel="noopener">Featured on Chợ Dev</a>
+</div>
+<script async src="https://chodev.pro/embed/badge.js"></script>
+```
+
+### React — iframe
+
+```jsx
+<iframe
+  src="https://chodev.pro/embed/badge/chodev?theme=light"
+  width={250}
+  height={54}
+  loading="lazy"
+  referrerPolicy="origin"
+  allowTransparency={true}
+  style={{ border: 'none', overflow: 'hidden', borderRadius: '14px', background: 'transparent' }}
+  title="Featured on Chợ Dev"
+>
+  <a href="https://chodev.pro/p/chodev?utm_source=chodev_badge&utm_medium=react&utm_campaign=featured_on_chodev&ref=badge-chodev" target="_blank" rel="noopener">Featured on Chợ Dev</a>
+</iframe>
+```
+
+### Markdown — GitHub README
+
+```md
+[![Featured on Chợ Dev](https://chodev.pro/api/badges/chodev?theme=light)](https://chodev.pro/p/chodev?utm_source=chodev_badge&utm_medium=readme&utm_campaign=featured_on_chodev&ref=badge-chodev)
 ```
 
 ## Thành phần được ghi nhận
