@@ -1,3 +1,5 @@
+[![Featured on Chợ Dev](https://chodev.pro/api/badges/web?theme=light)](https://chodev.pro/p/web?utm_source=chodev_badge&utm_medium=readme&utm_campaign=featured_on_chodev&ref=badge-web)
+
 # chodev.pro — Research Archive
 
 > Tài liệu nghiên cứu và lưu trữ các thành phần Chợ Dev được chia sẻ cho repository này.
