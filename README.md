@@ -30,12 +30,6 @@ Repository này ghi lại các tài liệu và thành phần kỹ thuật đư�
 
 Các bản capture thô, danh sách endpoint nội bộ/quản trị, dữ liệu cấu hình, file môi trường và metadata Git không được đưa vào repository công khai.
 
-## SDK
-
-Mã nguồn SDK có repository công khai riêng:
-[ chodevpro/chodev_analytis ](https://github.com/chodevpro/chodev_analytis)
-
-SDK khai báo giấy phép MIT trong repository gốc. Hãy giữ nguyên LICENSE và attribution khi sử dụng hoặc phân phối SDK.
 
 ## Sử dụng an toàn
 
