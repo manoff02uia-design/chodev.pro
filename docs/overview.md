@@ -7,12 +7,10 @@ Gói được cung cấp có các thành phần:
 - Một bản HTML đã render của trang.
 - Các JavaScript chunks được đặt theo cấu trúc static chunks của Next.js.
 - Tệp mô tả trang và manifest.
-- Một bản SDK analytics viết bằng TypeScript.
-- Các ghi chú kiểm kê do quá trình thu thập tạo ra.
 
 ## Kiến trúc có thể xác nhận
 
-Có thể xác nhận sự hiện diện của tài nguyên frontend dạng HTML/JavaScript và một SDK TypeScript. Tên file và cấu trúc chunks phù hợp với kiểu triển khai frontend Next.js.
+Có thể xác nhận sự hiện diện của tài nguyên frontend dạng HTML/JavaScript. Tên file và cấu trúc chunks phù hợp với kiểu triển khai frontend Next.js.
 
 Không thể suy ra đầy đủ kiến trúc backend, database, xác thực phía server hoặc hạ tầng triển khai chỉ từ các tài nguyên trình duyệt này.
 
