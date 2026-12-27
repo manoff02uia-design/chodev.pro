@@ -4,7 +4,7 @@
 
 ## Phạm vi
 
-Repository này ghi lại các tài liệu và thành phần kỹ thuật được cung cấp để nghiên cứu. Gói thu thập ban đầu gồm HTML đã render, các JavaScript chunks phía trình duyệt, dữ liệu mô tả trang và một bản SDK TypeScript.
+Repository này ghi lại các tài liệu và thành phần kỹ thuật được cung cấp để nghiên cứu. Gói thu thập ban đầu gồm HTML đã render, các JavaScript chunks phía trình duyệt và dữ liệu mô tả trang.
 
 **Lưu ý:** JavaScript chunks là mã frontend đã build, không phải source TypeScript/React nguyên bản và cũng không chứa backend server. Không nên mô tả snapshot này là toàn bộ mã nguồn của chodev.pro.
 
@@ -14,22 +14,18 @@ Repository này ghi lại các tài liệu và thành phần kỹ thuật đư�
 .
 ├── README.md
 ├── NOTICE.md
-├── docs/
-│   ├── overview.md
-│   ├── repository-structure.md
-│   └── source-inventory.md
-└── sdk/
-    └── README.md
+└── docs/
+    ├── overview.md
+    ├── repository-structure.md
+    └── source-inventory.md
 ```
 
 ## Thành phần được ghi nhận
 
 - **Frontend snapshot:** HTML và các bundle JavaScript phía client trong gói thu thập.
-- **SDK:** `@chodev/analytics`, SDK TypeScript đa nền tảng cho Web, React, Next.js và React Native.
 - **Tài liệu:** ghi chú về phạm vi, cấu trúc và nguồn gốc của các thành phần.
 
 Các bản capture thô, danh sách endpoint nội bộ/quản trị, dữ liệu cấu hình, file môi trường và metadata Git không được đưa vào repository công khai.
-
 
 ## Sử dụng an toàn
 
